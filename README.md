@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Hello, I’m YOUR NAME. A basket of fruit and a rice ball among falling blossoms." />
+<img src="assets/header.svg" width="100%" alt="Hello, I’m MANASVI CHANDRA. Planting seeds of logic and watching clean code bloom." />
 
 ### 🌸 Welcome to my little garden 🌸
 
@@ -12,10 +12,10 @@
 
 ## 🍙 About me
 
-- 🌷 I’m a **YOUR ROLE** from **YOUR CITY**
-- 🌱 Currently learning **SOMETHING NEW**
-- 🧺 Currently building **YOUR PROJECT**
-- 💐 Ask me about **YOUR FAVOURITE TOPICS**
+- 🌷 I’m a **Vibe Coder** from **Delhi**
+- 🌱 Currently learning **How to make commercial websites**
+- 🧺 Currently building **FORGOTTEN INDIA**
+- 💐 Ask me about **Marvel, Fantasy Fiction and anything in between**
 - 🍊 Fun fact: I love **Fruits Basket**
 
 <div align="center">
@@ -38,8 +38,10 @@
 
 | Project | What it does | Season |
 |---|---|---|
-| 🌸 [Project one](https://github.com/YOUR_USERNAME/REPO) | A short description | In bloom |
-| 🌿 [Project two](https://github.com/YOUR_USERNAME/REPO) | A short description | Sprouting |
+| 🌸 [Email Read Receipt](https://email-read-reciept-1.onrender.com) | A platform to know when your emails are actually read | In bloom |
+| 🌹 [Brilliance Academy](https://brilliance-college-portal.onrender.com) | Fully Functional College Management System | In bloom |
+| 🌺 [Unit Converter](https://unit-converter.manasvistudent2006.workers.dev) | An Unit Converter across length, weight, temperature, currency, area, volume, speed, pressure, power, and number systems—complete with live formulas and handy equivalents. | In bloom |
+| 🌿 [FORGOTTEN INDIA](https://forgotten-india-blue.vercel.app) | A place to know all about Hindu culture and traditions | Sprouting |
 
 <div align="center">
 
@@ -47,8 +49,8 @@
 
 ## 💌 Send me a petal
 
-[![Email](https://img.shields.io/badge/Email-e87d9b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-c3a6d8?style=for-the-badge)](https://linkedin.com/in/YOUR_HANDLE)
+[![vi.chandra56@gmail.com](https://img.shields.io/badge/Email-e87d9b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![https://www.linkedin.com/in/manasvi-chandra-5b13aa319/](https://img.shields.io/badge/LinkedIn-c3a6d8?style=for-the-badge)](https://linkedin.com/in/YOUR_HANDLE)
 
 *Thank you for visiting. Be kind to yourself today.* 🌷
 
