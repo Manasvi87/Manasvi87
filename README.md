@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Hello, I’m MANASVI CHANDRA. Planting seeds of logic and watching clean code bloom." />
+<img src="assets/header.svg?v=2" width="100%" alt="Hello, I’m MANASVI CHANDRA. Planting seeds of logic and watching clean code bloom." />
 
 ### 🌸 Welcome to my little garden 🌸
 
