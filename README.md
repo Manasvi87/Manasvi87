@@ -13,7 +13,7 @@
 ## 🍙 About me
 
 - 🌷 I’m a **Vibe Coder** from **Delhi**
-- 🌱 Currently learning **How to make commercial websites**
+- 🌱 Currently learning **How to make ChatBots**
 - 🧺 Currently building **FORGOTTEN INDIA**
 - 💐 Ask me about **Marvel, Fantasy Fiction and anything in between**
 - 🍊 Fun fact: I love **Fruits Basket**
